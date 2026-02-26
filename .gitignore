@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# References
+reference/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# PyTorch Lightning
+notebooks/lightning_logs/
+
+# Downloaded datasets
+projects/data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug / logs
+*.log
+*.tmp
+.env
+.env.*
